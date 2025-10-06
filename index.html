@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscador de Filmes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Buscador de Filmes</h1>
+        </header>
+        
+        <section class="search-section">
+            <form class="search-form" id="search-form">
+                <div class="input-group">
+                    <label for="movie-title">Título do Filme</label>
+                    <input type="text" id="movie-title" placeholder="Digite o título do filme..." required>
+                </div>
+                <button type="submit" id="search-button">Buscar Filme</button>
+            </form>
+        </section>
+        
+        <section class="results-section" id="results-section">
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
